@@ -39,16 +39,16 @@
 ```
 
 ---
-## 📦 Configs
+### [ Configs ]
 
-### 🖥️ Desktop Environment
+### -- [ Desktop Environment ] --
 
 | Project | Description |
 |:---|:---|
 | [Hyprland](https://github.com/Tschonitsch/hyprland) | Wayland compositor |
 | [Waybar](https://github.com/Tschonitsch/waybar) | Custom status bar |
 
-### 💻 Terminal
+### -- [ Terminal ] --
 
 | Project | Description |
 |:---|:---|
@@ -56,7 +56,7 @@
 | [Zsh](https://github.com/Tschonitsch/zsh) | Shell configuration |
 | [Tmux](https://github.com/Tschonitsch/tmux) | Terminal multiplexer |
 
-### 🛠️ TUI Applications
+### -- [ TUI Applications ] --
 
 | Project | Description |
 |:---|:---|
@@ -64,7 +64,7 @@
 | [Neovim](https://github.com/Tschonitsch/nvim) | Text editor |
 | [rmpc](https://github.com/Tschonitsch/rmpc) | MPD music player |
 
-### ⚙️ CLI Tools
+### -- [ CLI Tools ] --
 
 | Project | Description |
 |:---|:---|
