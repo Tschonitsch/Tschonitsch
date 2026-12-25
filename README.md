@@ -45,7 +45,7 @@
 
 | Project | Description |
 |:---|:---|
-| [Hypr](https://github.com/Tschonitsch/hypr) | Wayland compositor |
+| [Hyprland](https://github.com/Tschonitsch/hypr) | Wayland compositor |
 | [Waybar](https://github.com/Tschonitsch/waybar) | Custom status bar |
 
 ### -- [ Terminal ] --
