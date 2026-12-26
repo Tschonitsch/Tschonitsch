@@ -1,0 +1,31 @@
+name: Update terminal card
+
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+  push:
+    paths: ["scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency: update-terminal
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: python3 scripts/build_tiles.py
+      - run: python3 scripts/update_terminal.py
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Commit if the card changed
+        run: |
+          git add terminal.svg activity.svg chips README.md
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update terminal card"
+          git push

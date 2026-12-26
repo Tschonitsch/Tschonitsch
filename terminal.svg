@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 522" width="1000" height="522">
+<style>
+text{font-family:'JetBrains Mono','DejaVu Sans Mono',Menlo,Consolas,monospace;white-space:pre}
+.l{animation:in .25s ease-out both}
+.cmd{animation:type .9s steps(11) .4s both}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes in{from{opacity:0;transform:translateX(-6px)}}
+@keyframes type{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){.l,.cmd,.cur{animation:none}}
+</style>
+<rect x="1" y="1" width="998" height="520" rx="12" fill="#2d353b" stroke="#475258" stroke-width="2"/>
+<circle cx="24" cy="22" r="6" fill="#e67e80"/><circle cx="44" cy="22" r="6" fill="#dbbc7f"/><circle cx="64" cy="22" r="6" fill="#a7c080"/>
+<text x="500.0" y="27" fill="#859289" font-size="13" text-anchor="middle">tschonitsch@arch: ~</text>
+<line x1="1" y1="42" x2="999" y2="42" stroke="#475258"/>
+<text xml:space="preserve" class="p" style="animation-delay:0.00s" x="24" y="72" font-size="15" textLength="18.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#a7c080">❯ </tspan></text>
+<text xml:space="preserve" class="cmd" style="animation-delay:0.40s" x="42" y="72" font-size="15" textLength="99.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d3c6aa">githubfetch</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.40s" x="-20" y="112.0" font-size="8.4" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                           /\</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.43s" x="-20" y="123.6" font-size="8.4" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                           /\</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.46s" x="-20" y="135.2" font-size="8.4" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                           /\</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.49s" x="-20" y="146.8" font-size="8.4" textLength="307.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                           /\</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.52s" x="-20" y="158.4" font-size="8.4" textLength="317.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                         _`==&#x27;_</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.55s" x="-20" y="170.0" font-size="8.4" textLength="332.6" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                      _-~......~-_</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.58s" x="-20" y="181.6" font-size="8.4" textLength="352.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                                  _--~............~--_</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.61s" x="-20" y="193.2" font-size="8.4" textLength="383.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                            __--~~....................~~--__</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.64s" x="-20" y="204.8" font-size="8.4" textLength="443.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                .___..---~~~................................~~~---..___,</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.67s" x="-20" y="216.39999999999998" font-size="8.4" textLength="438.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                 `=.________________________________________________,=&#x27;</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.70s" x="-20" y="228.0" font-size="8.4" textLength="423.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                    @^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^@</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.73s" x="-20" y="239.6" font-size="8.4" textLength="378.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                             |  |  I   I   II   I   I  |  |</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.76s" x="-20" y="251.2" font-size="8.4" textLength="378.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                             |  |__I___I___II___I___I__|  |</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.79s" x="-20" y="262.79999999999995" font-size="8.4" textLength="378.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                             | /___I_  I   II   I  _I___\ |</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.82s" x="-20" y="274.4" font-size="8.4" textLength="378.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                             |&#x27;_     ~~~~~~~~~~~~~~     _`|</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.85s" x="-20" y="286.0" font-size="8.4" textLength="398.2" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                         __-~...~~~~~--------------~~~~~...~-__</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.88s" x="-20" y="297.6" font-size="8.4" textLength="438.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                 ___---~~......................................~~---___</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.91s" x="-20" y="309.2" font-size="8.4" textLength="499.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                     .___..---~~~......................................................~~~---..___,</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.94s" x="-20" y="320.79999999999995" font-size="8.4" textLength="493.9" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                      `=.______________________________________________________________________,=&#x27;</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.97s" x="-20" y="332.4" font-size="8.4" textLength="478.8" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                         @^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^@</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.00s" x="-20" y="344.0" font-size="8.4" textLength="428.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                   |   |    | |    |  |    ||    |  |    | |    |   |</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.03s" x="-20" y="355.6" font-size="8.4" textLength="428.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                   |   |____| |____|  |    ||    |  |____| |____|   |</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.06s" x="-20" y="367.2" font-size="8.4" textLength="428.4" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                   |__________________|____||____|__________________|</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.09s" x="-20" y="378.8" font-size="8.4" textLength="438.5" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">                                 _-|_____|_____|_____|__|------|__|_____|_____|_____|-_</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.50s" x="545" y="108" font-size="15" textLength="162.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#7fbbb3">tschonitsch</tspan><tspan fill="#d3c6aa">@</tspan><tspan fill="#7fbbb3">github</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.59s" x="545" y="131" font-size="15" textLength="162.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#859289">──────────────────</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.68s" x="545" y="154" font-size="15" textLength="153.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Location  </tspan><tspan fill="#d3c6aa">Germany</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.77s" x="545" y="177" font-size="15" textLength="243.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">OS        </tspan><tspan fill="#d3c6aa">Arch Linux x86_64</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.86s" x="545" y="200" font-size="15" textLength="162.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">WM        </tspan><tspan fill="#d3c6aa">Hyprland</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:1.95s" x="545" y="223" font-size="15" textLength="180.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Shell     </tspan><tspan fill="#d3c6aa">zsh + tmux</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.04s" x="545" y="246" font-size="15" textLength="135.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Terminal  </tspan><tspan fill="#d3c6aa">kitty</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.13s" x="545" y="269" font-size="15" textLength="144.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Editor    </tspan><tspan fill="#d3c6aa">Neovim</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.22s" x="545" y="292" font-size="15" textLength="207.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Keyboard  </tspan><tspan fill="#d3c6aa">Sofle (split)</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.40s" x="545" y="338" font-size="15" textLength="171.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Repos     </tspan><tspan fill="#d3c6aa">19 public</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.49s" x="545" y="361" font-size="15" textLength="99.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Stars     </tspan><tspan fill="#d3c6aa">6</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.58s" x="545" y="384" font-size="15" textLength="306.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Activity  </tspan><tspan fill="#d3c6aa">471 contributions / year</tspan></text>
+<text xml:space="preserve" class="l" style="animation-delay:2.67s" x="545" y="407" font-size="15" textLength="126.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#d699b6">Since     </tspan><tspan fill="#d3c6aa">2025</tspan></text>
+<g class="l" style="animation-delay:2.8s"><clipPath id="bar"><rect x="545" y="432" width="410" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="545" y="432" width="410" height="10" fill="#475258"/>
+<rect x="545.0" y="432" width="311.5" height="10" fill="#a7c080"/>
+<rect x="856.5" y="432" width="48.3" height="10" fill="#7fbbb3"/>
+<rect x="904.9" y="432" width="24.5" height="10" fill="#dbbc7f"/>
+<rect x="929.4" y="432" width="12.4" height="10" fill="#d699b6"/>
+</g>
+<circle cx="549" cy="457" r="4" fill="#a7c080"/><text x="558" y="461" font-size="12" fill="#d3c6aa">QML 76%</text>
+<circle cx="627.4" cy="457" r="4" fill="#7fbbb3"/><text x="636.4" y="461" font-size="12" fill="#d3c6aa">Lua 12%</text>
+<circle cx="705.8" cy="457" r="4" fill="#dbbc7f"/><text x="714.8" y="461" font-size="12" fill="#d3c6aa">Shell 6%</text>
+<circle cx="791.4" cy="457" r="4" fill="#d699b6"/><text x="800.4" y="461" font-size="12" fill="#d3c6aa">Python 3%</text>
+</g>
+<rect class="l" style="animation-delay:3s" x="545" y="476" width="26" height="16" fill="#475258"/>
+<rect class="l" style="animation-delay:3s" x="571" y="476" width="26" height="16" fill="#e67e80"/>
+<rect class="l" style="animation-delay:3s" x="597" y="476" width="26" height="16" fill="#a7c080"/>
+<rect class="l" style="animation-delay:3s" x="623" y="476" width="26" height="16" fill="#dbbc7f"/>
+<rect class="l" style="animation-delay:3s" x="649" y="476" width="26" height="16" fill="#7fbbb3"/>
+<rect class="l" style="animation-delay:3s" x="675" y="476" width="26" height="16" fill="#d699b6"/>
+<rect class="l" style="animation-delay:3s" x="701" y="476" width="26" height="16" fill="#83c092"/>
+<rect class="l" style="animation-delay:3s" x="727" y="476" width="26" height="16" fill="#9da9a0"/>
+<text xml:space="preserve" class="l" style="animation-delay:3.20s" x="24" y="504" font-size="15" textLength="18.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#a7c080">❯ </tspan></text>
+<g class="l" style="animation-delay:3.2s"><rect class="cur" x="42" y="491" width="9" height="17" fill="#d3c6aa"/></g></svg>
