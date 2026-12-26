@@ -1,6 +1,9 @@
 """Draw the link tiles and write README.md. Edit the lists below."""
 import pathlib
+import re
 from html import escape
+
+from light import save_light
 root = pathlib.Path(__file__).resolve().parent.parent
 chips = root/"chips"; chips.mkdir(exist_ok=True)
 FONT = "font-family=\"'JetBrains Mono','DejaVu Sans Mono',Menlo,Consolas,monospace\""
@@ -50,4 +53,15 @@ for i,(r,d,color) in enumerate(projects):
     md.append(link(r, f"card-{r}", ' width="49%"'))
 md.append('</p>')
 md += ['', f'<p>{prompt("p-activity", "git activity")}</p>', '', '<p><img src="activity.svg" width="100%" alt="GitHub contribution graph"></p>']
-(root/"README.md").write_text("\n".join(md) + "\n")
+for svg in chips.glob("*.svg"):
+    if not svg.stem.endswith("-light"):
+        save_light(svg)
+
+
+def themed(match):
+    return (f'<picture><source media="(prefers-color-scheme: light)" srcset="{match[1]}-light.svg">'
+            f'{match[0]}</picture>')
+
+
+readme = re.sub(r'<img src="([^"]+)\.svg"[^>]*>', themed, "\n".join(md))
+(root/"README.md").write_text(readme + "\n")

@@ -5,6 +5,8 @@ import pathlib
 import urllib.request
 from html import escape
 
+from light import save_light
+
 USER = "Tschonitsch"
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 
@@ -153,3 +155,5 @@ if __name__ == "__main__":
     user = fetch()
     (ROOT / "terminal.svg").write_text(draw(user, art))
     (ROOT / "activity.svg").write_text(draw_activity(user))
+    for name in ("terminal.svg", "activity.svg"):
+        save_light(ROOT / name)
