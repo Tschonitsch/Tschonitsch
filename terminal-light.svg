@@ -53,12 +53,12 @@ text{font-family:'JetBrains Mono','DejaVu Sans Mono',Menlo,Consolas,monospace;wh
 <text xml:space="preserve" class="l" style="animation-delay:2.58s" x="545" y="384" font-size="15" textLength="306.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#df69ba">Activity  </tspan><tspan fill="#5c6a72">480 contributions / year</tspan></text>
 <text xml:space="preserve" class="l" style="animation-delay:2.67s" x="545" y="407" font-size="15" textLength="126.0" lengthAdjust="spacingAndGlyphs"><tspan fill="#df69ba">Since     </tspan><tspan fill="#5c6a72">2025</tspan></text>
 <g class="l" style="animation-delay:2.8s"><clipPath id="bar"><rect x="545" y="432" width="410" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><rect x="545" y="432" width="410" height="10" fill="#e0dcc7"/>
-<rect x="545.0" y="432" width="313.9" height="10" fill="#8da101"/>
-<rect x="858.9" y="432" width="42.7" height="10" fill="#3a94c5"/>
-<rect x="901.6" y="432" width="21.6" height="10" fill="#dfa000"/>
-<rect x="923.2" y="432" width="20.1" height="10" fill="#df69ba"/>
+<rect x="545.0" y="432" width="318.2" height="10" fill="#8da101"/>
+<rect x="863.2" y="432" width="40.6" height="10" fill="#3a94c5"/>
+<rect x="903.8" y="432" width="20.6" height="10" fill="#dfa000"/>
+<rect x="924.4" y="432" width="19.5" height="10" fill="#df69ba"/>
 </g>
-<circle cx="549" cy="457" r="4" fill="#8da101"/><text x="558" y="461" font-size="12" fill="#5c6a72">QML 77%</text>
+<circle cx="549" cy="457" r="4" fill="#8da101"/><text x="558" y="461" font-size="12" fill="#5c6a72">QML 78%</text>
 <circle cx="627.4" cy="457" r="4" fill="#3a94c5"/><text x="636.4" y="461" font-size="12" fill="#5c6a72">Lua 10%</text>
 <circle cx="705.8" cy="457" r="4" fill="#dfa000"/><text x="714.8" y="461" font-size="12" fill="#5c6a72">Shell 5%</text>
 <circle cx="791.4" cy="457" r="4" fill="#df69ba"/><text x="800.4" y="461" font-size="12" fill="#5c6a72">Python 5%</text>
